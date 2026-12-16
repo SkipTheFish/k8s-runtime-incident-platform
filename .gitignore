@@ -30,6 +30,10 @@ coverage/
 coverage.out
 .cache/envtest/
 
+# local design documents
+/docs/PLAN.md
+/docs/SPEC.md
+
 # local Kubernetes and Helm output
 .kind/
 kind-output/
